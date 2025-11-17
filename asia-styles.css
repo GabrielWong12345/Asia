@@ -1,0 +1,221 @@
+/* =========================
+   SAMURAI-THEME FULL DESIGN
+   + SAMURAI RED HOUSE SUNSET BACKGROUND
+   ========================= */
+
+/* IMPORT JAPANESE TRADITIONAL FONT */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP&display=swap');
+
+/* BODY & BACKGROUND */
+body {
+    font-family: "Noto Serif JP", "Garamond", serif;
+    color: #2B2B2B;
+
+    /* Samurai sunset sky: warm reds, oranges, golden yellow, deep purple */
+    background: linear-gradient(to bottom, #8B0000 0%, #C72C48 40%, #FF7043 70%, #4B1F1F 100%);
+
+    /* Silhouette of samurai house / temple / mountains */
+    background-image: url('images/samurai-house-silhouette.png');
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* MAIN CONTAINER */
+#container {
+    width: 750px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgba(255, 248, 240, 0.85); /* parchment for readability */
+    border-left: 4px solid #8B0000; /* deep red house accents */
+    border-right: 4px solid #8B0000;
+    box-shadow: 0px 0px 25px rgba(0,0,0,0.5);
+}
+
+/* HEADER */
+#header {
+    text-align: center;
+    position: relative;
+    padding: 50px 20px;
+
+    /* Sunset + traditional Japanese house reds */
+    background: linear-gradient(to right, #8B0000, #C72C48, #FF7043);
+    color: #FFF8E1;
+    border-bottom: 4px solid #4B2E2E;
+}
+
+#header::after {
+    content: "";
+    background-image: url('images/cherry-blossom.jpg'); /* subtle cherry blossom overlay */
+    background-size: contain;
+    opacity: 0.1;
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+}
+
+#header h1 {
+    font-size: 72px;
+    letter-spacing: 3px;
+    margin: 0;
+    text-shadow: 2px 2px 2px rgba(0,0,0,0.2);
+}
+
+#header h2 {
+    font-size: 26px;
+    font-style: italic;
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+
+/* MENU */
+#menu {
+    width: 170px;
+    float: left;
+}
+
+#menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+#menu li {
+    background-color: #F0E6D2; /* rice paper */
+    border: 1px solid #8B0000;
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 6px;
+    font-family: "Noto Serif JP", serif;
+    font-weight: bold;
+    box-shadow: 1px 1px 5px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+#menu li::before {
+    content: "🏯"; /* small pagoda icon */
+    margin-right: 6px;
+}
+
+#menu li:hover {
+    background-color: #8B0000;
+    color: #FFF8E1;
+    transform: translateY(-2px);
+}
+
+#menu a:link,
+#menu a:visited {
+    color: #4B2E2E;
+    text-decoration: none;
+}
+
+#menu a:hover,
+#menu a:active {
+    color: #FFF8E1;
+    text-decoration: underline;
+}
+
+/* MAIN SECTION */
+#main {
+    margin-left: 190px;
+}
+
+#main h3 {
+    font-size: 24px;
+    color: #8B0000;
+    border-left: 5px solid #4B2E2E;
+    padding-left: 10px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+#main p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 8px 0;
+}
+
+/* LINKS */
+#main a:link,
+#main a:visited {
+    color: #8B0000;
+    text-decoration: underline;
+}
+
+#main a:hover,
+#main a:active {
+    color: #4B2E2E;
+}
+
+/* IMAGES */
+.rightfloat {
+    float: right;
+    margin: 8px;
+    border-radius: 12px;
+    border: 3px solid #8B0000;
+    box-shadow: 3px 3px 12px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+.rightfloat:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+#footer {
+    background: linear-gradient(to right, #4B2E2E, #8B0000);
+    margin-top: 20px;
+    clear: both;
+    padding: 12px 0;
+    text-align: center;
+}
+
+#footer p {
+    font-size: 15px;
+    color: #FFF8E1;
+}
+
+#footer a:link,
+#footer a:visited {
+    color: #FFF8E1;
+    text-decoration: underline;
+}
+
+#footer a:hover,
+#footer a:active {
+    color: #8B0000;
+}
+
+/* Default Asian sunset theme */
+body {
+    font-family: "Noto Serif JP", "Garamond", serif;
+    color: #2B2B2B;
+    background: linear-gradient(to bottom, #FF8C42, #FFD59E, #FFF8E1);
+}
+
+/* Japan-specific */
+body.japan {
+    background: linear-gradient(to bottom, #8B0000, #C72C48, #FF7043, #4B1F1F);
+    background-image: url('images/japanbackground.jpeg');
+}
+
+/* China-specific */
+body.china {
+    background: linear-gradient(to bottom, #B22222, #FF6347, #FFD700, #4B2E2E);
+    background-image: url('images/chinabackground.jpg');
+}
+
+/* Korea-specific */
+body.korea {
+    background: linear-gradient(to bottom, #A52A2A, #FF8C42, #FDDC99, #3C1F1F);
+    background-image: url('images/koreabackground.jpeg');
+}
+
+/* Malaysia-specific */
+body.malaysia {
+    background: linear-gradient(to bottom, #FF4500, #FFA500, #FFD700, #2E1F0F);
+    background-image: url('images/malaysiabackground.jpeg');
+}
